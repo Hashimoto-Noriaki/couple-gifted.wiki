@@ -20,6 +20,9 @@ npm cache clean --force
 ### 2. 入れ直し（npm 版 or ネイティブ版）
 
 ```bash
+# 今後のアップデートでも毎回許可されるように設定してから入れ直す
+npm config set allow-scripts=@anthropic-ai/claude-code --location=user
+
 # npm 版
 npm install -g @anthropic-ai/claude-code && nodenv rehash
 
